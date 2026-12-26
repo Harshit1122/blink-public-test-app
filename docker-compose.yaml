@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  public-test:
+    build:
+      context: .
+    ports:
+      - "5006:5006"
+    environment:
+      NODE_ENV: production
+      PORT: "5006"
+    restart: unless-stopped
