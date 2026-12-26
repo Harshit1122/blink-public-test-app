@@ -24,41 +24,62 @@
 Thumbs.db
 desktop.ini
 
-# Node.js dependencies
+# Node.js dependencies (installed in image)
 node_modules
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .npm
+.npmrc
 .yarn
-.pnp.*
+.pnp
+.pnp.js
 
 # Build artifacts and caches
 dist
 build
 out
-coverage
-.nyc_output
+.next
+.nuxt
 .cache
 .parcel-cache
 .eslintcache
+.turbo
+.nx
+coverage
+.nyc_output
 *.tsbuildinfo
 *.js.map
 
-# Test files and coverage
+# Test files and reports
 __tests__
 *.test.js
 *.spec.js
 *.test.ts
 *.spec.ts
 jest.config.*
-.jest
+jest.setup.*
+test-results
+playwright-report
+.cypress
 
-# Environment files
+# Environment and secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.crt
+
+# Docker files (not needed in build context)
+Dockerfile
+Dockerfile.*
+.dockerignore
+docker-compose.yaml
+docker-compose.yml
+compose.yaml
+compose.yml
 
 # Logs and temporary files
 logs
@@ -69,10 +90,13 @@ temp
 *.bak
 *.orig
 
-# Docker files
-Dockerfile*
-docker-compose*
-.dockerignore
+# Documentation
+README.md
+README.*
+CHANGELOG.md
+LICENSE
+docs
+*.md
 
 # CI/CD
 .github
@@ -80,14 +104,11 @@ docker-compose*
 .travis.yml
 .circleci
 Jenkinsfile
-
-# Documentation
-README.md
-CHANGELOG.md
-LICENSE
-docs
+azure-pipelines.yml
 
 # Misc
-*.md
 .vscode-test
 .nyc_output
+*.pid
+*.seed
+*.pid.lock
