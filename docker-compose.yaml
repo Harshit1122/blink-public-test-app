@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  node-clean:
+    build:
+      context: .
+    ports:
+      - "5006:5006"
+    environment:
+      NODE_ENV: production
+      PORT: "${PORT:-5006}"
+      DEMO_PASSWORD: "${DEMO_PASSWORD}"
+    restart: unless-stopped
